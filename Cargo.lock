@@ -519,7 +519,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "pdf-to-svg"
+name = "vectorize"
 version = "0.1.0"
 dependencies = [
  "anyhow",

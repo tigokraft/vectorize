@@ -12,7 +12,7 @@ cargo build --release
 ## Usage
 
 ```
-pdf-to-svg [OPTIONS] <INPUT>
+vectorize [OPTIONS] <INPUT>
 ```
 
 | Option | Description |
@@ -25,10 +25,10 @@ pdf-to-svg [OPTIONS] <INPUT>
 
 ```sh
 # Convert all pages
-pdf-to-svg document.pdf -o svgs/
+vectorize document.pdf -o svgs/
 
 # Convert page 2 only, at 2× scale
-pdf-to-svg document.pdf -p 2 -s 2.0 -o svgs/
+vectorize document.pdf -p 2 -s 2.0 -o svgs/
 ```
 
 Output files are named `page_0001.svg`, `page_0002.svg`, etc.
