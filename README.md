@@ -1,5 +1,4 @@
-# pdf-to-svg
-
+# Vectorize
 Converts PDF pages to SVG files using [MuPDF](https://mupdf.com/).
 
 ## Build
