@@ -1,0 +1,5 @@
+[env]
+# Required to build mupdf-sys on Windows with VS 2022
+MUPDF_MSVC_PLATFORM_TOOLSET = "v143"
+# Path to libclang.dll installed by LLVM (needed by bindgen)
+LIBCLANG_PATH = "C:\\Program Files\\LLVM\\bin"
